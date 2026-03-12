@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1748557353 source:c:\users\areej\desktop\project 1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1748557354 source:c:\users\-\desktop\project 1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1748557354 source:c:\users\-\desktop\c programing\project 1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
